@@ -1,2 +1,0 @@
-# dsh
-DSH redirect entry
